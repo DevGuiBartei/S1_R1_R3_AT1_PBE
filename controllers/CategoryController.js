@@ -27,9 +27,9 @@ async  store(req, res) {
   async  update(req, res) {
         try {
             const { id } = req.params;
-            const CategoryService = req.body;
+            const services = req.body;
 
-            await CategoryService.updatecategories(id, CategoryService);
+            await CategoryService.updatecategories(id, services);
             res.status(201).json({message: "Categoria atualizado com sucesso!"})
         } catch (error) {
             res.json({error: "Erro ao atualizar produto!"})
